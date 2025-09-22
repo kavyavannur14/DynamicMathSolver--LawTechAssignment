@@ -5,31 +5,43 @@ It showcases a professional project structure, RESTful API design, and dynamic t
 
 Features
 Dynamic HTML Generation: Uses EJS templating to inject calculated data into fixed HTML layouts.
+
 RESTful API: Provides clear and consistent endpoints for different problem types.
+
 Flexible Logic: The API can serve multiple variations of each problem type through URL query parameters.
+
 Professional Structure: Code is organized into controllers, routes, and views, following industry best practices.
+
 Clean and Efficient Code: The logic is self-contained, commented, and easy to understand.
 
-Technologies Used
+Technologies Used:
+
 Backend: Node.js, Express.js
+
 Templating Engine: EJS (Embedded JavaScript)
+
 Development Tools: Git, npm
 
 Getting Started.
 
 Prerequisites
+
 Node.js (v18 or higher is recommended)
+
 npm (Node Package Manager)
 
 Installation & Setup
 Clone the repository:
+
 git clone [https://github.com/kavyavannur14/DynamicMathSolver--LawTechAssignment.git](https://github.com/kavyavannur14/DynamicMathSolver--LawTechAssignment.git)
 
 
 Navigate to the project directory:
+
 cd DynamicMathSolver--LawTechAssignment
 
 Install dependencies:
+
 npm install
 
 Running the Application
