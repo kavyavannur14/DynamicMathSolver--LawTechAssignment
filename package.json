@@ -1,0 +1,21 @@
+{
+  "name": "lawtechproject",
+  "version": "1.0.0",
+  "description": "A professional backend solution for the developer assessment.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "backend",
+    "express",
+    "nodejs",
+    "assessment"
+  ],
+  "author": "kavyavannur",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.9",
+    "express": "^4.18.2"
+  }
+}

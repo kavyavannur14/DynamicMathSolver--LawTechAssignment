@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Compound Interest Solver Output</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container-ci">
+        <div class="arrow-col">
+            <div class="arrow arrow1">➜</div>
+            <div class="arrow arrow2">➜</div>
+            <div class="arrow arrow3">➜</div>
+            <div class="arrow arrow4">➜</div>
+            <div class="arrow arrow5">➜</div>
+        </div>
+        <div class="left-col">
+            <div class="step">
+                <span class="numbox"><%= principal %></span>
+                <span>×</span>
+                <div class="bracket">
+                    <span class="thirdBracket">[</span> 1 +
+                    <span class="fraction">
+                        <span class="top varbox R">r</span>
+                        <span class="bottom">100</span>
+                    </span> <span class="thirdBracket">]</span> <sup><%= timeInitial %></sup>
+                </div>
+                <span>=</span>
+                <span class="numbox"><%= amount %></span>
+            </div>
+            <div style="position: relative; left:130px; display: flex;flex-direction: column ; row-gap: 10px;">
+                <div class="step">
+                    <div class="bracket"> <span class="thirdBracket">[</span> 1 +
+                        <span class="fraction">
+                            <span class="top varbox R">r</span>
+                            <span class="bottom">100</span>
+                        </span> <span class="thirdBracket">]</span><sup><%= timeInitial %></sup>
+                    </div>
+                    <span>=</span>
+                    <span class="fraction">
+                        <span class="top"><%= amount %></span>
+                        <span class="bottom"><%= principal %></span>
+                    </span>
+                </div>
+                <div class="step">
+                    <div class="bracket"> <span class="thirdBracket">[</span> 1 +
+                        <span class="fraction">
+                            <span class="top varbox R">r</span>
+                            <span class="bottom">100</span>
+                        </span> <span class="thirdBracket">]</span><sup><%= timeInitial %></sup>
+                    </div>
+                    <span>=</span>
+                    <span class="fraction">
+                        <span class="top"><%= simplifiedNumerator %></span>
+                        <span class="bottom"><%= simplifiedDenominator %></span>
+                    </span>
+                </div>
+                <div class="dashed-container">
+                    <div class="bracket"> <span class="thirdBracket">[</span> 1 +
+                        <span class="fraction">
+                            <span class="top varbox R">r</span>
+                            <span class="bottom">100</span>
+                        </span> <span class="thirdBracket">]</span>
+                    </div>
+                    <span>=</span>
+                    <span class="fraction">
+                        <span class="top"><span class="numbox num6"><%= rootNumerator %></span></span>
+                        <span class="bottom"><span class="numbox num5"><%= rootDenominator %></span></span>
+                    </span>
+                    <div class="dashed-line"></div>
+                    <div class="step">
+                        <span class="blackbox-inline"><%= rootNumerator %>³ = <%= simplifiedNumerator %><br><%= rootDenominator %>³ = <%= simplifiedDenominator %></span>
+                    </div>
+                </div>
+            </div>
+            <div class="step">
+                <span class="fraction">
+                    <span class="top varbox R">r</span>
+                    <span class="bottom">100</span>
+                </span>
+                <span>=</span>
+                <span class="fraction">
+                    <span class=" top"><span class="numbox num1"><%= rateFractionNumerator %></span></span>
+                    <span class="bottom"><span class="numbox num5"><%= rootDenominator %></span></span>
+                </span>
+                <span style="margin-left: 80px;">r</span>
+                <span>=</span>
+                <span class="numbox"><%= rate %>%</span>
+            </div>
+        </div>
+        <div class="right-col">
+            <div class="right-top-box">
+                <img src="/images/interesticon.png" alt="icon">
+                <div class="vertical-content">
+                    <span>Interest Compounded Annually</span>
+                    <div class="blackbox-container">
+                        <div class="long-arrow"></div>
+                        <div class="blackbox" style="color: #000;">
+                            <span class="numbox"><%= principal %></span>
+                            <span class="numbox num3"><%= timeInitial %></span>
+                            <span class="numbox"><%= amount %></span>
+                        </div>
+                    </div>
+                    <span style="text-align: center;">years</span>
+                </div>
+            </div>
+            <div class="blackbox" style="padding-left: 35px;">
+                Amount of the same sum in <%= timeFinal %> years at<br />
+                the same rate of compound interest
+            </div>
+            <div style="position: relative;left: 126px; display: flex; flex-direction: column; row-gap: 20px;">
+                <div class="calc-line">
+                    <span>=</span>
+                    <span class="numbox"><%= principal %></span>
+                    <span class="bracket"> <span class="thirdBracket">[</span>1 +
+                        <span class="fraction">
+                            <span class="top"><%= rate %></span>
+                            <span class="bottom">100</span>
+                        </span> <span class="thirdBracket">]</span> <sup><%= timeFinal %></sup>
+                    </span>
+                </div>
+                <div class="calc-line">
+                    <span>=</span>
+                    <span class="numbox"><%= principal %></span>
+                    <span>×</span>
+                    <span class="fraction">
+                        <span class="top"><%= rootNumerator %></span>
+                        <span class="bottom"><%= rootDenominator %></span>
+                    </span>
+                    <span>×</span>
+                    <span class="fraction">
+                        <span class="top"><%= rootNumerator %></span>
+                        <span class="bottom"><%= rootDenominator %></span>
+                    </span>
+                </div>
+                <div class="calc-line">
+                    <span>=</span>
+                    <span class="highlight"><%= finalAmount %></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
